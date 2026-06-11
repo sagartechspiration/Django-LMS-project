@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+cbs/
+env/
+
+# Django Database
+db.sqlite3
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# Media Files
+media/
