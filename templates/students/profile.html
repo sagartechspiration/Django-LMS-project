@@ -1,0 +1,25 @@
+{% extends 'students/base.html' %}
+
+{% block content %}
+
+    <h2>Student Profile</h2>
+    {% if student %}
+    <div class="card p-4">
+            <p>
+                Name:
+                {{student.name}}
+            </p>
+            <p>
+                Email:
+                {{student.email}}
+            </p>
+            <p>
+                Course:
+                {{student.course}}
+            </p>
+    </div>
+    {% else %}
+        <p>No student data available.</p>
+    {% endif %}
+    
+{% endblock %}

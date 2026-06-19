@@ -1,20 +1,26 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang='en'>
 <head>
-    <meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>CareerConnect</title>
-    <link rel='stylesheet' href='main.css'>
+    <link rel="stylesheet" type="text/css" href="{% static 'css/style.css' %}">
 </head>
 <body>
     <h1>Welcome to CareerConnect - Student Portal</h1>
     <hr>
-    <a href="/">Home </a>
-    <a href="/students/">Student Home page</a>
+    <a href="/students/">Home page</a>
+    <a href="/students/profile/">Student Profile</a>
+    <a href="/students/courses/">Courses</a>
+    <a href="/students/add/">Add Student</a>
     <hr>
     {% block content %}
     
     {% endblock %}
+    <footer>
+        <hr>
+        <p>&copy; 2024 CareerConnect. All rights reserved.</p>  
+    </footer>
+    <script src="{% static 'js/script.js' %}"></script>
     
 </body>
 </html>
